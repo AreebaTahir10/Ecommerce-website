@@ -1,0 +1,53 @@
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #6c757d;
+  --bg-light: #f8f9fa;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-light);
+}
+
+/* Custom styles complementing Bootstrap */
+.hero-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 100px 0;
+  margin-bottom: 2rem;
+}
+
+.product-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image {
+  height: 200px;
+  object-fit: cover;
+}
+
+.sidebar {
+  min-height: calc(100vh - 56px);
+  background-color: #343a40;
+  color: white;
+}
+
+.sidebar .nav-link {
+  color: rgba(255,255,255,.8);
+}
+
+.sidebar .nav-link:hover {
+  color: white;
+  background-color: rgba(255,255,255,.1);
+}
+
+.sidebar .nav-link.active {
+  color: white;
+  background-color: var(--primary-color);
+}
